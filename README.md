@@ -93,7 +93,12 @@ Target variable:
 - Matplotlib, Seaborn, Plotly
 
 ---
+## Results Summary
 
+- Random Forest Classifier — Accuracy: 0.81  
+- XGBoost — F1 Score: 0.75
+   
+---
 ## ▶️ How to Run
 
 ### Option 1: Google Colab (Recommended)
